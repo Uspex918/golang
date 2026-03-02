@@ -13,7 +13,7 @@ func main() {
 
 	number := 15
 	// ptr := &number
-	var ptr *int = &number
+	var ptr *int
 	fmt.Println(number)
 	fmt.Println(ptr, "указатель")
 	if ptr != nil {
