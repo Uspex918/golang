@@ -1,13 +1,18 @@
 {
-  "[go]": {
-    "editor.defaultFormatter": "golang.go",
-    "editor.formatOnSave": true,
-    "editor.codeActionsOnSave": {
-      "source.organizeImports": true
+    "[go]": {
+        "editor.defaultFormatter": "golang.go",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+    "go.useLanguageServer": true,
+    "gopls": {
+        "formatting.gofumpt": true
+    },
+
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.executorMap": {
+        "go": "go run ."
     }
-  },
-  "go.useLanguageServer": true,
-  "gopls": {
-    "formatting.gofumpt": true
-  }
 }
